@@ -1,0 +1,8 @@
+numpy==1.26.4
+pandas==2.3.3
+scikit-learn==1.6.0
+scipy==1.11.4
+matplotlib==3.8.4
+notebook==7.0.8
+ipykernel==6.28.0
+nbconvert==7.10.0
