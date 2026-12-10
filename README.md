@@ -1,8 +1,5 @@
 # PS-LIME: Local Black-Box Explanations with Pattern Structures
 
-Ivan Tikholaz · MSc Data Science, HSE University  
-Ordered Sets for Data Analysis, HSE University
-
 ## Reproduce the experiment
 
 Use Python 3.11. The dataset is bundled with scikit-learn, so the experiment itself runs offline.
